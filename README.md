@@ -15,4 +15,12 @@ All images live in `assets/`. No build step is needed: open `index.html` in a br
 2. Go to **Settings → Pages**, set the source to the `main` branch and the `/ (root)` folder.
 3. Your site will be live at `https://<your-username>.github.io/<repository>/`.
 
-Fonts load from Google Fonts (Outfit). The "Download Resume" buttons still point to `#`; add your resume PDF to `assets/` and update those links.
+Fonts load from Google Fonts (Outfit). The "Download Resume" buttons open `assets/Kurt-Balbuena-Resume.pdf`. Replace that file to update your resume.
+
+## Inquiry form
+Every "Hire me!" button opens a short inquiry form (name, email, company, service, budget, timeline, project details). Submissions are sent to kurtleinard2@gmail.com through FormSubmit (formsubmit.co), a free service that needs no account or server.
+
+**One-time activation:** the first time someone submits the form (submit a test yourself after publishing), FormSubmit emails kurtleinard2@gmail.com an activation link. Click it once; after that, every inquiry arrives in your inbox automatically. To keep your address out of the page source, FormSubmit's activation email also gives you a random alias. Replace the email at the end of `HIRE_ENDPOINT` in each page with that alias.
+
+## Image viewer
+Click (or press Enter on) any artwork, poster, shirt, merch piece or social post to view it larger. Use the arrows or the left/right keys to move between pieces and Esc to close.
